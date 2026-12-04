@@ -4,6 +4,16 @@ Weather Tray is a small Python 3 and GTK3 application for Raspberry Pi OS. It sh
 
 The tray uses the StatusNotifierItem and DBusMenu D-Bus protocols directly through GLib/Gio. This works with the `wf-panel-pi` tray host and avoids the deprecated `libayatana-appindicator` GTK API. GTK and Cairo draw the icon locally; weather requests use only Python's standard library.
 
+## Screenshots
+
+![Weather Tray icon with the expanded seven-day forecast menu](screenshots/tray-menu.png)
+
+| Current conditions and hourly forecast | Seven-day forecast |
+| --- | --- |
+| ![Current conditions and upcoming hourly forecast](screenshots/forecast-current.png) | ![Daily highs, lows, and rain chances for seven days](screenshots/forecast-week.png) |
+
+![Weather Tray settings](screenshots/settings.png)
+
 ## Install and run
 
 Clone the repository and run the installer:
